@@ -26,3 +26,8 @@ Active Learning
 Just Sort It! A Simple and Effective Approach to Active Preference Learning
 [http://proceedings.mlr.press/v70/maystre17a/maystre17a.pdf]
 (http://proceedings.mlr.press/v70/maystre17a/maystre17a.pdf)
+
+EHR
+Using Anchors to Estimate Clinical State without Labeled Data
+[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419996/pdf/1986456.pdf]
+(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419996/pdf/1986456.pdf)
